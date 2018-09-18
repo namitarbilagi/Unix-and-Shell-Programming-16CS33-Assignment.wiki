@@ -34,6 +34,7 @@ DESCRIPTION
        When outputting to a tty, lines are colored according to priority: lines of level ERROR and higher are colored red; lines of level NOTICE and higher are highlighted; other lines are displayed
        normally.
 
+option - m:
 
 
 
