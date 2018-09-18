@@ -37,6 +37,7 @@ DESCRIPTION
 option - m:
 ![option m](https://github.com/namitarbilagi/Unix-and-Shell-Programming-16CS33-Assignment/blob/master/Screenshot%20from%202018-09-18%2019-39-11.png?raw=true)
 
-option -b:
+option - b:
+![option b](https://github.com/namitarbilagi/Unix-and-Shell-Programming-16CS33-Assignment/blob/master/Screenshot%20from%202018-09-18%2019-39-11.png?raw=true)
 
 
