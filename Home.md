@@ -45,3 +45,7 @@ option - q:
 
 option - t:
 ![option t](https://github.com/namitarbilagi/Unix-and-Shell-Programming-16CS33-Assignment/blob/master/Screenshot%20from%202018-09-18%2022-07-40.png?raw=true)
+
+option - u:
+![option u](https://github.com/namitarbilagi/Unix-and-Shell-Programming-16CS33-Assignment/blob/master/Screenshot%20from%202018-09-18%2022-27-34.png?raw=true)
+
